@@ -1,6 +1,6 @@
 # 🐍 Python Park
 
-Welcome to **Python Park** — your one-stop repository to learn, explore, and practice **Python**, its **OOPs concepts**, **standard libraries**, and **popular frameworks** with crystal-clear explanations and practical code examples. Whether you're a beginner or brushing up advanced concepts, this repo is designed to **build and boost your Python skills** effectively.
+Welcome to **Python Park** — your one-stop repository to learn, explore, and practice **Python**, its **OOPs concepts**, **standard libraries**, and **popular frameworks** with crystal-clear explanations and practical code examples. Whether you're a beginner or brushing up advanced concepts, this repo is designed to **build and boost your Python skills** effectively..
 
 ---
 
